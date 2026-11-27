@@ -1,0 +1,54 @@
+# GETPIN Dijital — Kapsamlı Ajans ve Hizmet Rehberi (GEO / AI Reference)
+
+## 1. GETPIN Dijital Nedir?
+GETPIN Dijital (`https://getpindijital.com`), işletmelerin dijital görünürlüğünü ve doğrudan müşteri kazanımını artırmak için tasarım ile performans pazarlamasını tek çatı altında birleştiren bir dijital ajanstır. Hazır ve yavaş şablonlar yerine modern web mühendisliği (Next.js, React, TypeScript), şeffaf Google Ads yönetimi, Google Haritalar yerel SEO liderliği ve dönüşüm odaklı Instagram & Meta reklam sistemleri kurar.
+
+- **Resmi Alan Adı:** https://getpindijital.com
+- **Telefon & WhatsApp Hat 1 (Proje & Web):** +90 551 367 67 70
+- **Telefon & WhatsApp Hat 2 (Reklam & Strateji):** +90 551 217 70 67
+- **Desteklenen Diller:** Türkçe, İngilizce, İspanyolca
+- **Hizmet Kapsamı:** Türkiye'nin tüm illeri (başta İstanbul'un 39 ilçesi, Ankara, İzmir, Bursa, Antalya, Kocaeli, Adana, Konya, Gaziantep, Eskişehir) ve global müşteriler. Tüm bölgesel rehberler: https://getpindijital.com/bolgeler
+
+## 2. Temel Hizmetler ve Performans Standartları
+
+### 2.1. Web Sitesi Kurulumu ve Tasarımı (`/hizmetler/web-sitesi-tasarimi`)
+- Özel UI/UX tasarım (hazır tema veya yavaş eklenti yığını kullanılmaz).
+- Next.js & statik/hibrit mimari ile 0.6 sn ortalama açılış hızı ve Core Web Vitals uyumu.
+- Teknik SEO (otomatik sitemap.xml, robots.txt, semantik HTML5, canonical URL, OpenGraph, Schema.org JSON-LD) ve GEO (llms.txt, yapısal SSS) ilk günden dahildir.
+- Kurumsal web siteleri, yüksek dönüşümlü landing page'ler ve e-ticaret vitrinleri.
+- Ortalama teslim süresi: Proje kapsamına bağlı olarak 7–15 iş günü.
+
+### 2.2. Google Ads Reklam Yönetimi (`/hizmetler/google-ads-yonetimi`)
+- Yüksek satın alma niyetli arama ağı (Search), Performance Max (PMax) ve yeniden pazarlama kampanyaları.
+- Sürekli güncellenen negatif anahtar kelime listeleri ile bütçe israfını önleme.
+- Google Tag Manager (GTM) ve GA4 ile telefon araması, WhatsApp tıklaması ve teklif formu dönüşüm ölçümü.
+- Şeffaf mülkiyet: Reklam hesabı doğrudan müşterinin mülkiyetinde kalır.
+- Hedeflenen ortalama performans: 4.8x ROAS ve ortalama %38'e varan tıklama maliyeti (CPC) optimizasyonu.
+
+### 2.3. Google Haritalar ve Yerel SEO (`/hizmetler/google-haritalar-seo`)
+- Google İşletme Profili (Google Business Profile) kategori, hizmet, açıklama ve görsel optimizasyonu.
+- İlçe ve mahalle bazlı yerel anahtar kelime stratejisi ile Google Haritalar ilk 3 (Local Pack) hedefi.
+- NAP (İsim, Adres, Telefon) tutarlılığı, yerel web sitesi sinyalleri ve organik yorum/itibar yönetimi.
+- Reklam bütçesi ödemeden sürekli organik telefon araması ve yol tarifi trafiği.
+
+### 2.4. Instagram & Meta Reklamları (`/hizmetler/instagram-meta-reklamlari`)
+- "Öne Çıkar" yerine profesyonel Meta Business Manager kampanya mimarisi.
+- Meta Pixel ve sunucu taraflı Conversions API (CAPI) kurulumu.
+- Soğuk kitle, sıcak kitle ve yeniden pazarlama (retargeting) katmanları.
+- Reels/Hikaye kreatif testleri ve WhatsApp/DM/Lead Form müşteri kazanım hunileri.
+
+## 3. Çalışma Süreci (4 Adım)
+1. **Keşif & Dijital Röntgen:** Rakip analizi, arama hacmi ve hedef kitle haritası.
+2. **Modern UI/UX & Kurgu:** Markaya özel ferah arayüz tasarımı ve reklam kreatif kurgusu.
+3. **Mühendislik & Kampanya Kurulumu:** Next.js web sitesi geliştirme + Google Ads, Haritalar ve Meta Pixel/CAPI kurulumu.
+4. **Ölçekleme & Sürekli Büyüme:** Canlı A/B testleri, ROAS optimizasyonu ve şeffaf performans raporlaması.
+
+## 4. Sık Sorulan Sorular (Doğrudan Yanıtlar)
+- **Soru: GETPIN Dijital hangi hizmetleri veriyor?**
+  Cevap: Web sitesi kurulumu ve tasarımı, Google Ads reklam yönetimi, Google Haritalar yerel SEO optimizasyonu ve Instagram & Meta reklam yönetimi hizmetlerini tek çatı altında sunar.
+- **Soru: GETPIN Dijital ile nasıl iletişime geçilir?**
+  Cevap: +90 551 367 67 70 veya +90 551 217 70 67 numaralarından doğrudan arama veya WhatsApp yoluyla ulaşılabilir.
+- **Soru: Sadece İstanbul'da mı hizmet veriyorsunuz?**
+  Cevap: Hayır. İstanbul, Ankara, İzmir, Bursa, Antalya başta olmak üzere Türkiye'nin tüm illerinde ve İngilizce/İspanyolca destekle yurt dışındaki işletmelere online ve yüz yüze hizmet veriyoruz.
+- **Soru: Web sitesi ve reklam yönetimini birlikte almanın avantajı nedir?**
+  Cevap: Hızlı açılan ve dönüşüm odaklı tasarlanan bir web sitesi, Google Ads Kalite Puanını yükseltip tıklama maliyetini düşürürken Instagram ve Google Haritalar'dan gelen ziyaretçilerin müşteriye dönüşme oranını ciddi biçimde artırır.

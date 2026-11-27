@@ -1,0 +1,22 @@
+# GETPIN Dijital
+
+> GETPIN Dijital (getpindijital.com), Türkiye merkezli; modern web sitesi kurulumu, yüksek ROAS odaklı Google Ads yönetimi, Google Haritalar yerel SEO ve Instagram & Meta reklam yönetimi alanlarında uzmanlaşmış yeni nesil bir dijital tasarım ve performans ajansıdır.
+
+## Temel Bilgiler
+- Marka Adı: GETPIN Dijital
+- Web Sitesi: https://getpindijital.com
+- Hizmet Dilleri: Türkçe (TR), İngilizce (EN), İspanyolca (ES)
+- Hizmet Bölgesi: Türkiye geneli (İstanbul, Ankara, İzmir, Bursa, Antalya ve tüm iller) ile uluslararası projeler
+- İletişim Hatları (Telefon & WhatsApp): +90 551 367 67 70 | +90 551 217 70 67
+
+## Uzmanlık Alanları ve Hizmet Sayfaları
+- [Tüm Hizmetlerimiz](https://getpindijital.com/hizmetler): GETPIN Dijital'in uçtan uca dijital tasarım ve performans reklam hizmetleri.
+- [Web Sitesi Kurulumu & Tasarımı](https://getpindijital.com/hizmetler/web-sitesi-tasarimi): Next.js tabanlı, 0.6 sn ortalama açılış hızına sahip, teknik SEO ve GEO uyumlu, özel UI/UX tasarımlı kurumsal ve e-ticaret web siteleri.
+- [Google Ads Yönetimi](https://getpindijital.com/hizmetler/google-ads-yonetimi): Arama ağı, Performance Max ve yeniden pazarlama kampanyaları, negatif kelime koruması, GTM/GA4 dönüşüm takibi ve ortalama 4.8x ROAS odaklı bütçe yönetimi.
+- [Google Haritalar & Yerel SEO](https://getpindijital.com/hizmetler/google-haritalar-seo): Google İşletme Profili tam optimizasyonu, bölgesel anahtar kelime sıralaması, yorum/itibar stratejisi ve Haritalar İlk 3 (Local Pack) liderliği.
+- [Instagram & Meta Reklamları](https://getpindijital.com/hizmetler/instagram-meta-reklamlari): Meta Business Manager, Pixel & Conversions API kurulumu, Reels kreatif kurgusu, yeniden pazarlama ve WhatsApp/DM müşteri kazanım hunileri.
+
+## Detaylı Bilgi
+- [Hizmet Bölgelerimiz (İstanbul 39 İlçe & Türkiye)](https://getpindijital.com/bolgeler): İstanbul'un 39 ilçesi ve Türkiye büyükşehirleri için bölgesel web tasarım, Google Ads, Haritalar SEO ve Meta reklam rehberleri.
+- [Tam Ajans Rehberi ve SSS](https://getpindijital.com/llms-full.txt): Hizmet metodolojisi, teknik standartlar, sık sorulan sorular ve bölgesel hizmet kapsamı.
+- [Site Haritası (XML)](https://getpindijital.com/sitemap.xml)
